@@ -62,7 +62,7 @@ const SlantShapes = () => {
     {isVisible && (
         <>
             {/* Slant panels */}
-            <div className="fixed inset-0 flex">
+            <div className="fixed inset-0 flex z-[999]">
                 <div
                 ref={leftRef}
                 className="absolute inset-y-0 left-0 w-3/4 bg-gray-900 clip-left z-10"
@@ -74,7 +74,7 @@ const SlantShapes = () => {
             </div>
 
             {/* Button */}
-            <div className="absolute inset-0 z-20 flex items-center justify-center">
+            <div className="absolute inset-0 z-[999] flex items-center justify-center">
                 <button
                 onClick={handleClick}
                 className="bg-white text-black px-6 py-3 rounded-lg font-bold hover:bg-gray-200 transition"
